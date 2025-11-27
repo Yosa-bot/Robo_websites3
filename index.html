@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Linear Regression</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Linear Regression Made Simple</h1>
+    <p>Learn what it is, how it works, and try it yourself!</p>
+  </header>
+
+  <section>
+    <h2>What Is Linear Regression?</h2>
+    <p>
+      Linear regression is a method used to find a straight line that best represents the
+      relationship between two variables. If one variable changes and the other reacts,
+      linear regression helps us understand and predict that behavior.
+    </p>
+
+    <h2>How Does It Work?</h2>
+    <ol>
+      <li><strong>Collect Data:</strong> Gather pairs of values, like hours studied vs. test scores.</li>
+      <li><strong>Plot the Points:</strong> Put the data on a graph to visualize the trend.</li>
+      <li><strong>Find the Best-Fitting Line:</strong> Use math (least squares) to find the smoothest line through the data.</li>
+      <li><strong>Use the Line to Predict:</strong> For any new x value, the line gives an estimated y.</li>
+    </ol>
+
+    <h2>Where Is It Used?</h2>
+    <ul>
+      <li><strong>Business:</strong> Predicting sales, revenue, or growth.</li>
+      <li><strong>Health:</strong> Modeling trends like blood pressure or weight.</li>
+      <li><strong>Science:</strong> Understanding relationships in experiments.</li>
+      <li><strong>Engineering:</strong> Estimating outputs like speed or pressure.</li>
+    </ul>
+
+    <h2>Try It Yourself!</h2>
+    <p>Click the button to generate random data and see the regression line.</p>
+
+    <div id="plotArea">
+      <canvas id="plotCanvas" width="500" height="300"></canvas>
+    </div>
+
+    <button id="generateBtn">Generate New Data</button>
+    <p id="equation"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
